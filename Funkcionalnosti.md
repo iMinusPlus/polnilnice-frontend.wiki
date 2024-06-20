@@ -8,6 +8,8 @@ Domača stran nam prikazuje zemljevid, kjer so prav tako prikazane lokacije poln
 
 ![Domača stran](https://github.com/iMinusPlus/polnilnice-frontend/blob/master/Screenshot%202024-06-20%20211632.png)
 
+Za prijavo in registracijo se prav tako uporabljajo storitve zalednega dela kjer se podatki tudi obdelajo. Obdelani podatki se nato pošljejo nazaj na čelni del (preko REST-a), ki čaka na odziv. Primer obdelave podatkov je prijava uporabnika, kjer se more preverit ujemanje gesla z uporabniškim imenom.
 
+![prijava uporabnika](https://github.com/iMinusPlus/polnilnice-frontend/blob/master/Screenshot%202024-06-20%20211743.png)
 
 
