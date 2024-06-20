@@ -30,3 +30,11 @@ Ključne funkcionalnosti projekta vključujejo:
 * Strežniška infrastruktura: Strežniki za obdelavo in shranjevanje podatkov o polnilnicah.
 * Povezljivost: Internetna povezava za posodabljanje podatkov.
 * Varnost: Zavarovanje podatkov in zaščita uporabniških informacij pred nepooblaščenim dostopom.
+
+## Zahteve za čelni del (Frontend)
+
+* Platforma: spletna aplikacija, dostopna preko različnih naprav (računalniki, tablični računalniki, pametni telefoni).
+* Uporabniški vmesnik: Interaktivni zemljevid za prikaz polnilnih mest, vnosna polja za iskanje, in obvestilni sistem za spremljanje stanja polnilnic.
+* Združljivost: Podpora za sodobne spletne brskalnike (Chrome, Firefox, Edge, Safari).
+* Odzivnost: Prilagodljiv dizajn, ki zagotavlja dobro uporabniško izkušnjo na različnih velikostih zaslona.
+
