@@ -7,6 +7,6 @@ Za uporabo zalednega dela je potreben [Docker](https://www.docker.com/)
 
 ## Zagon zalednega dela
 
-Za zagon dobljene slike je potrebno uporabit docker ukaz `docker run IMAGENAME:VERSION`. Slika se lahko požene tudi z imenom containerja in portom z ukazom na primer: `docker run -d --name CONTAINER_NAME -p HOST_PORT:$CONTAINER_PORT IMAGE_NAME`. Priporočena je uporaba porta 3000 `HOST_PORT: 3000`
+Za zagon dobljene slike je potrebno uporabit docker ukaz `docker run IMAGENAME:VERSION`. Slika se lahko požene tudi z imenom containerja in portom z ukazom na primer: `docker run -d --name CONTAINER_NAME -p HOST_PORT:$CONTAINER_PORT IMAGE_NAME`. Priporočena je uporaba porta 3001 `HOST_PORT: 3001`
 
 Prav tako je priporočljiva uporaba našega zalednega dela ki ga lahko najdemo [tukaj](https://github.com/iMinusPlus/elektropolnilnice-backend/).
